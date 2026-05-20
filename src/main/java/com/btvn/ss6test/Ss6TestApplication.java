@@ -1,0 +1,13 @@
+package com.btvn.ss6test;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class Ss6TestApplication {
+
+    public static void main(String[] args) {
+        SpringApplication.run(Ss6TestApplication.class, args);
+    }
+
+}
